@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+.DS_Store
+data/cafe_sales_2024_2025.csv
+data/weather_2024_2025.csv
+data/merged_sales_weather.csv
+data/merged_sales_weather_backup.csv
