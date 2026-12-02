@@ -15,13 +15,15 @@ weekdays = ["월", "화", "수", "목", "금", "토", "일"]
 
 rows = []
 
+
 for i in range(30):
+    day = date(2024, 7, 1) + timedelta(days=i)
+
     if i < 15:
-        day = date(2024, 1, 1) + timedelta(days=i)
-        temp = round(random.uniform(-5, 8), 1)
+        temp = round(random.uniform(18, 24), 1)
     else:
-        day = date(2024, 7, 1) + timedelta(days=i - 15)
-        temp = round(random.uniform(22, 32), 1)
+        temp = round(random.uniform(25, 32), 1)
+
 
     visitors = random.randint(150, 350)
     ice = max(0, int(40 + temp * 4 + random.randint(-10, 10)))
